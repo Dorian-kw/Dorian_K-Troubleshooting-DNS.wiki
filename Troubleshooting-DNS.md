@@ -52,7 +52,7 @@ zone "0.168.192.in-addr.arpa." IN { type forward; forwarders { 192.168.0.2; }; f
 Cela permet au resolver de savoir quel SOA contacter pour une requête DNS vers la zone formation.lab.
 
 * Test "dig resolver.formation.lab" et "dig dhcpd.formation.lab" pour vérifier si les requêtes DNS pour le domaine formation.lab fonctionnement désormais.
-* Wireshark sur resolver : Wireshark me permet le traffic du resolver, celui-ci nous indique que le DNS répond bien avec la bonne IP.
+* Wireshark sur resolver : Wireshark nous permet de voir le traffic du resolver et il nous indique qu'il répond bien avec l’IP de serveur resolver de l’intranet.
 ![dns 3](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/b71537e7-6ef1-42ca-a4cd-97bb9b18389b)
 ![dns 4](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/36223243-abd1-447d-bcde-e4e313015e39)
 ![dns 5](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/7ec11ab3-3150-4005-949e-4edab3bbe695)
