@@ -19,7 +19,7 @@ Commande :
 Le client arrive a établir une connexion avec le resolver, le soucis est qu'il ne reconnaît pas le resolver en tant que serveur à contacter lors d'une requête DNS. 
 Lors d'une requête DNS, l'erreur la plus probable est que le serveur DHCP n'a pas connaissance de l'adresse du resolver en raison d'une mauvaise  configuration.
 
-## Proposition de solution
+## Solution
 
 * Ajout de "option domain-name-servers 192.168.0.1" dans le fichier etc/dhcp/dhcpd.conf du DHCP. Cela permettra au client d'être informer de l'adresse IP a contacté si il souhaite effectué une requête dns.
 
@@ -52,7 +52,7 @@ zone "0.168.192.in-addr.arpa." IN { type forward; forwarders { 192.168.0.2; }; f
 Cela permet au resolver de savoir quel SOA contacter pour une requête DNS vers la zone formation.lab.
 
 * Test "dig resolver.formation.lab" et "dig dhcpd.formation.lab" pour vérifier si les requêtes DNS pour le domaine formation.lab fonctionnement désormais.
-* Wireshark sur resolver : Wireshark nous permet de voir le traffic du resolver et il nous indique qu'il répond bien avec l’IP de serveur resolver de l’intranet.
+* Wireshark sur resolver : Wireshark nous permet de voir le traffic du resolver et il nous indique qu'il répond bien avec l’IP du serveur resolver de l’intranet.
 ![dns 3](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/b71537e7-6ef1-42ca-a4cd-97bb9b18389b)
 ![dns 4](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/36223243-abd1-447d-bcde-e4e313015e39)
 ![dns 5](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/7ec11ab3-3150-4005-949e-4edab3bbe695)
