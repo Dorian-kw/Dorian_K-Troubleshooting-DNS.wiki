@@ -63,8 +63,9 @@ Commande :
 * dig resolver.formation.lab : Cette commande me permet d'effectué une requête dns vers le domaine formation.lab.
 * Wireshark sur le résolveur : Wireshark me permet d'analyser les paquets qui sont envoyés entre le client -1 et le resolver.
 * Log SOA : Les log du SOA sont utilisé pour trouver le message d'erreur renvoyé au démarrage du service DNS.+
+![1](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/ac9536be-5fff-41a5-8349-f18a1e8b4195)
 
-![1](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/2a5319b1-bc28-47c5-a90d-4073e4
+
 ![2](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/623cde9b-c890-46a0-a8b6-2219b8e9061f)
 3cfe57)
 
