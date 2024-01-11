@@ -31,7 +31,7 @@ Lors d'une requête DNS, l'erreur la plus probable est que le serveur DHCP n'a p
 
 # Situation 2
 
-Collecte de symptômes
+## Collecte de symptômes
 Commande :
 *dig www.google.com : Cette commande nous permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisé dans le but de vérifier la connectivité avec internet. On peut donc voir que cette commande pose problème.
 *dig resolver.formation.lab : Cette commande me permet de vérifier la connectivité avec le domaine formation.lab. Nous pouvons voir que le resolver n'arrive pas a résoudre cette requête DNS.
