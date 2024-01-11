@@ -62,4 +62,21 @@ Cela permet au resolver de savoir quel SOA contacter pour une requête DNS vers 
 Commande :
 * dig resolver.formation.lab : Cette commande me permet d'effectué une requête dns vers le domaine formation.lab.
 * Wireshark sur le résolveur : Wireshark me permet d'analyser les paquets qui sont envoyés entre le client -1 et le resolver.
-* Log SOA : Les log du SOA sont utilisé pour trouver le message d'erreur renvoyé au démarrage du service DNS.
+* Log SOA : Les log du SOA sont utilisé pour trouver le message d'erreur renvoyé au démarrage du service DNS.+
+
+![1](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/2a5319b1-bc28-47c5-a90d-4073e4
+![2](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/623cde9b-c890-46a0-a8b6-2219b8e9061f)
+3cfe57)
+
+## Problème
+Le SOA semble être incapable de charger la zone formation.lab lors du démarrage du service DNS. LCela peut être du a un problème sur la configuration ou une erreur dans le fichier de configuration.
+
+## ## Solution
+Le problème résidait dans le fait que la zone ne se terminait pas par un point, ce qui conduisait le service à ajouter "formation.lab" à la fin de chaque adresse. Pour résoudre cela il faut ajouter un point à la fin du nom de domaine, pour passer par exemple de "soa.formation.lab" à "soa.formation.lab.").
+![dans solution 1](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/a8ab7884-7b4a-4239-b2dc-9fd81a9423b0)
+![dans solution 2](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/67b5cae1-b1f5-4a0d-9f2f-a2aa0dd31ba8)
+
+![dans solution 3](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/2d790c57-a5b4-4514-a93c-6f0d7c98f33c)
+
+
+
