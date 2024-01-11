@@ -1,6 +1,6 @@
-* Nom : Malpica Arana
-* Prénom : Maxime
-* Matricule : HE202259
+* Nom : Kwizera
+* Prénom : Dorian
+* Matricule : HE201996
 
 # Situation 1
 ## Collecte de symptômes
