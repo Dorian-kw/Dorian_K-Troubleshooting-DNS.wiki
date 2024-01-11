@@ -5,8 +5,7 @@
 # Situation 1
 ## Collecte des symptômes
 Commande :
-
-dig www.google.com ; Cette commande me permet de vérifier si un serveur DNS fonctionne correctement avec une URL donné en paramètre. Je l'ai utilisée pour vérifier la connectivité a internet. Je remarque que la requête s'effectue ici normalement.
+ping 192.168.0.1 ; Cette me permet de vérifier la connectivité entre 2 machines. Je l'ai utilisée pour vérifier la connectivité entre client -1 et le resolver. Je remarque donc que ces 2 machines sont bien connecté entre elle, du moins elle sont en mesure de communiqué correctement.
 
 # Situation 2
 
