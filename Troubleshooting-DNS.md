@@ -74,7 +74,7 @@ Commande :
 ## Problème
 Le SOA semble être incapable de charger la zone formation.lab lors du démarrage du service DNS. LCela peut être du a un problème sur la configuration ou une erreur dans le fichier de configuration.
 
-## ## Solution
+## Solution
 Le problème résidait dans le fait que la zone ne se terminait pas par un point, ce qui conduisait le service à ajouter "formation.lab" à la fin de chaque adresse. Pour résoudre cela il faut ajouter un point à la fin du nom de domaine, pour passer par exemple de "soa.formation.lab" à "soa.formation.lab.").
 ![dans solution 1](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/a8ab7884-7b4a-4239-b2dc-9fd81a9423b0)
 ![dans solution 2](https://github.com/Dorian-kw/Dorian_K-Troubleshooting-DNS/assets/156319237/67b5cae1-b1f5-4a0d-9f2f-a2aa0dd31ba8)
